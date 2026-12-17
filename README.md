@@ -1,6 +1,6 @@
 # Mahan Fakhimi
 
-**AI-Native Developer | Full-Stack & AI Engineer**
+**Full-Stack AI Engineer | LangGraph · Vercel AI SDK · TypeScript | Agent safety & evaluation**
 
 I specialize in building production-grade AI agent architectures, LLM tooling, and scalable backend systems. With 6 years of hands-on engineering experience, I focus on turning complex, multi-agent workflows into reliable, maintainable, and secure software.
 
